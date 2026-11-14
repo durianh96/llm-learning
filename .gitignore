@@ -1,0 +1,13 @@
+# Ignore virtual environments and caches
+.venv/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+
+# Keep local reference clones on disk without bloating GitHub push
+references/cs336-assignment1-basics/
+references/cs336-lectures/
+references/cs336-site/
+references/cs336-spring2025-lectures/
+references/nanochat/
